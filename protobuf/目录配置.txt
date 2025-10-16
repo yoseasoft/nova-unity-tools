@@ -1,0 +1,6 @@
+注：默认为项目相对目录(../代表当前目录的上一级目录)，可以改为绝对目录 例如E:/amber/common/proto
+
+<proto>../../../common/main/proto/
+
+注：pb生成目录可填一个或多个,保证一行一个就行。
+<pb>../../../edit/main/amber_plan/Assets/_Resources/conf/proto
